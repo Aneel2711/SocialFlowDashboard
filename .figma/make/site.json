@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Manage social media accounts, schedule content, track daily tasks, and measure performance in one organized workspace for marketers, creators, and teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
